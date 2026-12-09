@@ -1,0 +1,22 @@
+CENTRAL DO AR - SITE
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta central_do_ar_site.
+3. Abra o arquivo index.html no navegador.
+
+Arquivos:
+- index.html: conteúdo do site.
+- style.css: aparência e responsividade.
+- script.js: menu mobile e ano automático.
+- assets/: logo e fotos enviadas.
+
+Contatos configurados:
+WhatsApp: (41) 99620-1946
+Telefone: (41) 3348-8595
+Instagram: @centralarcondicionado_cwb
+
+Antes de publicar:
+- Confirme com a empresa os serviços, horários, endereço e áreas atendidas.
+- Confirme que os números e o perfil do Instagram estão corretos.
+- O site ainda precisa ser hospedado para ficar acessível publicamente.
